@@ -1,0 +1,87 @@
+======================================================================
+RSAgent Report
+======================================================================
+Generated: 2026-06-03 11:09:06
+
+## Task
+  Description: segment the dog
+  Image path:  ./test_images/dog.jpg
+
+## Result
+  Success:     True
+  Total turns: 8
+  Total time:  140.74s
+  Final mask:  IDs=[]
+
+## Statistics
+  VLM calls:   8
+  VLM time:    139.00s (avg: 17.38s)
+  SAM calls:   3
+  SAM time:    1.65s (avg: 0.55s)
+
+## Turn Details
+  Turn 1:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    8.650s
+
+  Turn 2:
+    VLM action:  box
+    Reasoning:   Current image shows a simple cartoon dog face: an orange/brown oval with white eyes and a gray nose/...
+    New masks:   []
+    SAM time:    1.653s
+    VLM time:    27.554s
+
+  Turn 3:
+    VLM action:  box
+    Reasoning:   The image shows a cartoon-style dog face as a brown/orange oval with white eyes and a gray mouth on ...
+    New masks:   []
+    SAM time:    0.001s
+    VLM time:    23.246s
+
+  Turn 4:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    9.015s
+
+  Turn 5:
+    VLM action:  point
+    Reasoning:   The image shows a stylized dog consisting of an orange oval head with white eyes and a gray nose on ...
+    New masks:   []
+    SAM time:    0.001s
+    VLM time:    42.492s
+
+  Turn 6:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    10.060s
+
+  Turn 7:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    9.887s
+
+  Turn 8:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    8.100s
+
+## Output Files
+  Report (JSON):  ./output/dog_segment_the_dog_20260603_110645/report.json
+  Final mask:     ./output/dog_segment_the_dog_20260603_110645/final_mask.png
+  Final overlay:  ./output/dog_segment_the_dog_20260603_110645/final_overlay.png
+  Output dir:     ./output/dog_segment_the_dog_20260603_110645
+
+======================================================================
+End of Report
+======================================================================

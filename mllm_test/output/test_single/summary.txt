@@ -1,0 +1,60 @@
+======================================================================
+RSAgent Report
+======================================================================
+Generated: 2026-06-02 18:04:41
+
+## Task
+  Description: segment the dog
+  Image path:  ./test_images/dog.jpg
+
+## Result
+  Success:     True
+  Total turns: 4
+  Total time:  53.22s
+  Final mask:  IDs=[0]
+
+## Statistics
+  VLM calls:   4
+  VLM time:    52.96s (avg: 13.24s)
+  SAM calls:   1
+  SAM time:    0.05s (avg: 0.05s)
+
+## Turn Details
+  Turn 1:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    9.311s
+
+  Turn 2:
+    VLM action:  None
+    Reasoning:   
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    8.353s
+
+  Turn 3:
+    VLM action:  point
+    Reasoning:   The current image shows a simple cartoon orange face on a light gray background, which appears to be...
+    New masks:   [0]
+    SAM time:    0.051s
+    VLM time:    22.829s
+
+  Turn 4:
+    VLM action:  answer
+    Reasoning:   The current Mask 0 has a score of 0.950 and covers the primary target object completely. The mask en...
+    New masks:   []
+    SAM time:    0.000s
+    VLM time:    12.470s
+    TERMINAL - Selected: [0]
+
+## Output Files
+  Report (JSON):  ./output/test_single/report.json
+  Final mask:     ./output/test_single/final_mask.png
+  Final overlay:  ./output/test_single/final_overlay.png
+  Output dir:     ./output/test_single
+
+======================================================================
+End of Report
+======================================================================

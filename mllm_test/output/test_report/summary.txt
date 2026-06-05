@@ -1,0 +1,38 @@
+======================================================================
+RSAgent Report
+======================================================================
+Generated: 2026-06-02 18:03:48
+
+## Task
+  Description: test task
+  Image path:  ./test.jpg
+
+## Result
+  Success:     True
+  Total turns: 2
+  Total time:  30.50s
+  Final mask:  IDs=[0]
+
+## Statistics
+  VLM calls:   2
+  VLM time:    20.00s (avg: 10.00s)
+  SAM calls:   1
+  SAM time:    10.00s (avg: 10.00s)
+
+## Turn Details
+  Turn 1:
+    VLM action:  point
+    Reasoning:   Test reasoning
+    New masks:   [0]
+    SAM time:    5.000s
+    VLM time:    10.000s
+
+## Output Files
+  Report (JSON):  ./output/test_report/report.json
+  Final mask:     
+  Final overlay:  
+  Output dir:     ./output/test_report
+
+======================================================================
+End of Report
+======================================================================
